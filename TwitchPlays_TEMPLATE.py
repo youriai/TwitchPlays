@@ -8,7 +8,7 @@ from TwitchPlays_KeyInput import *
 ##################### GAME VARIABLES #####################
 
 # Replace this with your Twitch username. Must be all lowercase.
-TWITCH_CHANNEL = 'yourihq'
+TWITCH_CHANNEL = 'TWITCH_CHANNEL_HERE'
 
 # If streaming on Youtube, set this to False
 STREAMING_ON_TWITCH = True
